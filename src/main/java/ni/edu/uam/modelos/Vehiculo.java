@@ -1,6 +1,6 @@
 package ni.edu.uam.modelos;
 
-import java.util.Date;
+
 
 public class Vehiculo {
     private String marca;
@@ -50,24 +50,17 @@ public class Vehiculo {
         this.velocidadMaxima = velocidadMaxima;
     }
 
-    public void encender(){
-        System.out.println("encendido");
+    public void encender(String mensaje){
+        System.out.println(mensaje+ " Encendido");
     }
 
-    public void apagar(){
-        System.out.println("apagado");
+    public void apagar(String mensaje){
+        System.out.println(mensaje + " apagado");
     }
 
-    public StringBuilder mostarInfo(){
-        StringBuilder sb = new StringBuilder();
-        sb.append("Marca: ").append(marca);
-        sb.append("\n");
-        sb.append("Modelo: ").append(modelo);
-        sb.append("\n");
-        sb.append("Año: ").append(anio);
-        sb.append("\n");
-        sb.append("Velocidad maxima: ").append(velocidadMaxima);
-        sb.append("\n");
-        return sb;
+    public void mostrarInfoGeneral(){
+        System.out.println("Automóvil: " + getMarca() + " " + getModelo() + " (" + getAnio() + ")");
     }
+
+
 }

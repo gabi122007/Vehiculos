@@ -1,6 +1,5 @@
 package ni.edu.uam.modelos;
 
-import java.util.Date;
 
 public class Auto extends Vehiculo{
     private int numeroPuertas;
@@ -11,14 +10,14 @@ public class Auto extends Vehiculo{
         this.tipoCombustible = tipoCombustible;
     }
 
-    public Auto(String marca, String modelo, Date anio, double velocidadMaxima, int numeroPuertas, String tipoCombustible) {
+    public Auto(String marca, String modelo, int anio, double velocidadMaxima, int numeroPuertas, String tipoCombustible) {
         super(marca, modelo, anio, velocidadMaxima);
         this.numeroPuertas = numeroPuertas;
         this.tipoCombustible = tipoCombustible;
     }
 
-    public void mostrarInformacion() {
-        System.out.println("Automóvil: " + getMarca() + " " + getModelo() + " (" + getAnio() + ")");
+    public void mostrarInformacionAuto() {
+        mostrarInfoGeneral();
         System.out.println("Velocidad máxima: " + getVelocidadMaxima() + " km/h");
         System.out.println("Puertas: " + numeroPuertas + ", Combustible: " + tipoCombustible);
     }
